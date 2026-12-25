@@ -13,7 +13,7 @@ Sırık, kendi WISECP kurulumunuzun içinde çalışan bir modüldür. Bu sayfa,
 
 ## Bilgiler Nereye Gider
 
-Yalnızca siz bir teklif gönderirseniz o müşteriye, WISECP’nin e-posta ayarlarıyla.
+Disk kullanımını, WISECP’de tanımlı olan kendi sunucunuza sorar. Teklif, yalnızca siz gönderirseniz o müşteriye WISECP’nin e-posta ayarlarıyla gider.
 
 Sırık geliştiriciye veya üçüncü bir tarafa bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
 

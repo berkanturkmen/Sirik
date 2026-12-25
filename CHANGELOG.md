@@ -8,3 +8,10 @@
 - Aynı ödeme dönemindeki üst paketler ve fiyatları.
 - Düzenlenebilir teklif metni, teklif gidenler ve büyüyenler.
 - Türkçe ve İngilizce, açık ve koyu görünüm.
+
+### Düzeltme, 25 Aralık 2026
+
+- Disk kullanımı artık doğrudan hizmetin sunucusundan okunur, WISECP’de ek bir ayar gerekmez.
+- Kullanımı okunamayan hizmetler **Ölçülemeyenler** bölümünde gösterilir.
+- Bilgiler henüz hazırlanmadıysa liste bunu açıkça söyler.
+- WISECP’nin zamanlanmış görevleri durduysa modül sizi uyarır.

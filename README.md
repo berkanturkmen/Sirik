@@ -40,12 +40,14 @@ Görüntülerdeki kişiler ve kayıtlar uydurmadır.
 1. Sağdaki **Releases** (sürümler) bölümünden `Sirik-0.1.0.zip` dosyasını indirin.
 2. WISECP’de **Araçlar → Eklentiler** sayfasını açın, **Yeni Eklenti Yükle** ile bu dosyayı seçin.
 3. Modülü etkinleştirin. Sol menüde **Domatesli** başlığının altında açılır.
+4. WISECP’de **Ayarlar → Otomasyon** sayfasını açın ve zamanlanmış görevlerin çalıştığını denetleyin. Modül bilgilerini bu görevlerle yeniler.
 
 ## Başlarken
 
 1. **Ayarlar**’dan yüzde kaç dolunca haber verileceğini ve teklif metnini belirleyin.
-2. Bir paketin disk sınırı görünmüyorsa **Paketler**’den elle yazın.
-3. **Sığmayanlar**’dan bir müşteriye basın, paketi seçip **Teklifi Gönder**’e basın.
+2. Hizmetler günde bir kez ölçülür. Disk kullanımı WISECP’de hizmetin sayfasında görünüyorsa ek bir ayar gerekmez.
+3. Kullanımı okunamayan hizmetlere **Ölçülemeyenler**’den bakın. Sınırı bilinmeyen paketin sınırını **Paketler**’den elle yazın.
+4. **Sığmayanlar**’dan bir müşteriye basın, paketi seçip **Teklifi Gönder**’e basın.
 
 ## Güvenlik
 
