@@ -4,6 +4,10 @@
 
 - Yeni sürüm çıkınca modülün ekranında yazar.
 
+### Düzeltme, 25 Aralık 2026
+
+- Paketinin disk sınırı WISECP’de yazmayan hizmet artık sorunsuz görünmez, **Ölçülemeyenler**’de listelenir. Sınırı **Paketler**’den yazabilirsiniz.
+
 ## 0.1.0, 25 Aralık 2026
 
 İlk sürüm.
